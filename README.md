@@ -1,5 +1,5 @@
 
-```markdown
+
 # OS-Multithreaded-Height-Sorter
 
 ![C++](https://img.shields.io/badge/Language-C%2B%2B-00599C?style=flat&logo=cplusplus)
